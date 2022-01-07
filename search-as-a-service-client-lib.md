@@ -34,6 +34,16 @@
 
 * Add dependencies in dependencies section
 
+* For Example:
+
+```
+
+ dependencies {
+    classpath "com.gorylenko.gradle-git-properties:gradle-git-properties:2.4.0-rc1"
+    }
+
+```
+
 
 
 ## creating collection
