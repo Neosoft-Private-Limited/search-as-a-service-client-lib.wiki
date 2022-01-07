@@ -26,5 +26,10 @@
 
 * Click and Apply and Ok.
 
+## Add dependencies
+
+After Adding jar File we need to add dependencies in build.gradle file
+
+* After
 
 ## creating collection
