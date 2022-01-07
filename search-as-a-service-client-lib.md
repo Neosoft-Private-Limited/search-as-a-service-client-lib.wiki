@@ -28,8 +28,12 @@
 
 ## Add dependencies
 
-After Adding jar File we need to add dependencies in build.gradle file
+* After Adding jar File we need to add dependencies in build.gradle file.
 
-* After
+* click on your project->build.gradle-> dependencies
+
+* Add dependencies in dependencies section
+
+
 
 ## creating collection
