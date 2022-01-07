@@ -25,3 +25,6 @@
 * Select the jar file from the required folder.
 
 * Click and Apply and Ok.
+
+
+## creating collection
