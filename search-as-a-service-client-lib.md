@@ -67,3 +67,10 @@ ResponseEntity<SolrResponseDTO> create(@RequestBody SolrCreateCollectionDTO solr
 	}
 
 ```
+
+public SolrResponseDTO create(String collectionName, String sku) {
+		log.debug("create");
+		return solrCollectionServicePort.create(collectionName, sku);
+	}
+
+````
