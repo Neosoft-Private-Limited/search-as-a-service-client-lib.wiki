@@ -26,7 +26,7 @@
 
 * Click and Apply and Ok.
 
-## Add dependencies
+# Add dependencies
 
 * After Adding jar File we need to add dependencies in build.gradle file.
 
@@ -45,7 +45,7 @@
 
 ```
 
-# Collections
+# Collections:-
 
 ### How to create collection in client lib using Jar
 
@@ -209,7 +209,7 @@ public ResponseEntity<SolrResponseDTO> delete(@PathVariable String collectionNam
     }
 
 ```
-# Schema
+# Schema:-
 
 ### How to schema  in client lib using Jar
 
