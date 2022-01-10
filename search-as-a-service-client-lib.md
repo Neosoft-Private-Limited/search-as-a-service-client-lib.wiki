@@ -56,6 +56,26 @@ For Example:-
 
 ```
 
+@Data
+@NoArgsConstructor
+@EqualsAndHashCode
+public class SolrCreateCollectionDTO {
+
+    private String collectionName;
+    private String sku;
+
+    public SolrCreateCollectionDTO(String collectionName, String sku) {
+        this.collectionName = collectionName;
+        this.sku = sku;
+    }
+
+
+}
+
+```
+
+```
+
 
 ResponseEntity<SolrResponseDTO> create(@RequestBody SolrCreateCollectionDTO solrCreateCollectionDTO) {
 
@@ -136,3 +156,56 @@ For Example :-
 
 ```
 
+### How to Get collection in client lib using Jar
+
+```
+
+public ResponseEntity<SolrGetCollectionsResponseDTO> getAll() {
+		logger.info("get-all endpoint just got a hit..");
+
+		SolrGetCollectionsResponseDTO solrGetCollectionsResponseDTO = getSolrCollections.getCollections();
+		if (solrGetCollectionsResponseDTO.getStatusCode() == 200) {
+			return ResponseEntity.status(HttpStatus.OK).body(solrGetCollectionsResponseDTO);
+		} else {
+			return ResponseEntity.status(HttpStatus.BAD_REQUEST).body(solrGetCollectionsResponseDTO);
+		}
+	}
+
+```
+
+```
+    public SolrGetCollectionsResponseDTO getCollections() {
+        log.debug("getCollections");
+        return solrCollectionServicePort.getCollections();
+    }
+}
+
+```
+
+### How to Delete collection in client lib using Jar
+
+```
+
+public ResponseEntity<SolrResponseDTO> delete(@PathVariable String collectionName) {
+
+		logger.debug("Solr Collection delete");
+
+		SolrResponseDTO solrResponseDTO = deleteSolrCollection.delete(collectionName);
+
+		if (solrResponseDTO.getStatusCode() == 200) {
+			return ResponseEntity.status(HttpStatus.OK).body(solrResponseDTO);
+		} else {
+			return ResponseEntity.status(HttpStatus.BAD_REQUEST).body(solrResponseDTO);
+		}
+
+	}
+
+```
+```
+
+ public SolrResponseDTO delete(String collectionName) {
+        log.debug("delete");
+        return solrCollectionServicePort.delete(collectionName );
+    }
+
+```
