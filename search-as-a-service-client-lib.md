@@ -49,7 +49,7 @@
 
 ## How to creating collection client lib using Jar
 
-
+* For creating collection we are using usecase . In the usecase there is create method which is taking collection name and capacity planning(sku)
 
 
 
@@ -74,6 +74,10 @@ ResponseEntity<SolrResponseDTO> create(@RequestBody SolrCreateCollectionDTO solr
 ```
 
 * usecase
+
+* For creating collection we are using usecase . In the usecase there is create method which is taking collection name and capacity planning(sku)
+
+
 ```
 
 public SolrResponseDTO create(String collectionName, String sku) {
@@ -82,3 +86,4 @@ public SolrResponseDTO create(String collectionName, String sku) {
 	}
 
 ```
+
