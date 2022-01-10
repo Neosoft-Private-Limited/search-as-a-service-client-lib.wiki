@@ -49,6 +49,17 @@
 
 ## How to creating collection client lib using Jar
 
+* For creating collection we need to pass collectionName and Capacity plan
+
+For Example:-
+
+```
+
+ "collectionName": "string",
+  "sku": "string"
+
+```
+
 * For creating collection we are using usecase . In the usecase there is create method which is taking collection name and capacity planning(sku)return solrCollectionServicePort
 
 
