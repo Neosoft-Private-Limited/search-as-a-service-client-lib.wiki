@@ -209,7 +209,7 @@ public ResponseEntity<SolrResponseDTO> delete(@PathVariable String collectionNam
     }
 
 ```
-## Schema
+# Schema
 
 ### How to schema  in client lib using Jar
 
