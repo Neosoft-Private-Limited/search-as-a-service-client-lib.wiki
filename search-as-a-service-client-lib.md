@@ -90,6 +90,16 @@ public SolrResponseDTO create(String collectionName, String sku) {
 
 ## How to Update collection client lib using Jar
 
+* For Update collection we need to pass collectionName and collectionNewName .
+
+For Example:-
+
+```
+
+"collectionName": "string",
+  "collectionNewName": "string"
+
+```
 ```
 
 	public ResponseEntity<SolrResponseDTO> rename(@RequestBody SolrRenameCollectionDTO solrRenameCollectionDTO) {
