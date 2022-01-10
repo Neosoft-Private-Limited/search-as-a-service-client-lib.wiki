@@ -218,9 +218,135 @@ public ResponseEntity<SolrResponseDTO> delete(@PathVariable String collectionNam
 ```
 # Schema:-
 
-### How to schema  in client lib using Jar
+### How to create schema  in client lib using Jar
 
 * For Example:
 
+```
+@Data
+@NoArgsConstructor
+@EqualsAndHashCode
+public class SolrSchemaResponseDTO {
+
+	private String tableName;
+	private String name;
+	private SolrFieldDTO[] attributes;
+	private int statusCode;
+	public SolrSchemaResponseDTO(SolrSchemaResponseDTO solrSchemaResponseDto) {
+		this.tableName = solrSchemaResponseDto.getTableName();
+		this.name=solrSchemaResponseDto.getName();
+		this.attributes=solrSchemaResponseDto.getAttributes();
+		this.statusCode=solrSchemaResponseDto.getStatusCode();
+	}
+	
+	public SolrSchemaResponseDTO(String tableName, String name, SolrFieldDTO[] attributes) {
+		this.tableName = tableName;
+		this.name = name;
+		this.attributes = attributes;
+	}
+	
+}
+```
+```
+public ResponseEntity<SolrSchemaResponseDTO> create(
+			@RequestBody SolrSchemaDTO newSolrSchemaDTO) {
+		log.debug("Solr Schema Create");
+		log.debug("Received Schema as in Request Body: {}", newSolrSchemaDTO);
+		SolrSchemaResponseDTO solrResponseDTO = 
+				createSolrSchema.create(
+						newSolrSchemaDTO.getTableName(), 
+						newSolrSchemaDTO.getName(), 
+						newSolrSchemaDTO);
+		if(solrResponseDTO.getStatusCode() == 200)
+			return ResponseEntity.status(HttpStatus.OK).body(solrResponseDTO);
+		else
+			return ResponseEntity.status(HttpStatus.BAD_REQUEST).body(solrResponseDTO);
+	}
+
+```
+* UseCase:-
+```
+public SolrSchemaResponseDTO create(String tableName,String name, SolrSchemaDTO newSolrSchemaDTO) {
+		log.debug("create Schema");
+		return solrSchemaServicePort.create(tableName, name, newSolrSchemaDTO);
+	}
+}
+
+```
+
+### How to Update schema  in client lib using Jar
+
+```
+public ResponseEntity<SolrSchemaResponseDTO> update(
+			@PathVariable String tableName, 
+			@PathVariable String name, 
+			@RequestBody SolrSchemaDTO newSolrSchemaDTO) {
+		log.debug("Solr schema update");
+		log.debug("Received Schema as in Request Body: {}", newSolrSchemaDTO);
+		SolrSchemaResponseDTO solrSchemaDTO = updateSolrSchema.update(tableName, name, newSolrSchemaDTO);
+		SolrSchemaResponseDTO solrResponseDTO = new SolrSchemaResponseDTO(solrSchemaDTO);
+		if(solrResponseDTO.getStatusCode() == 200)
+			return ResponseEntity.status(HttpStatus.OK).body(solrResponseDTO);
+		else
+			return ResponseEntity.status(HttpStatus.BAD_REQUEST).body(solrResponseDTO);
+	}
+```
+* UseCase
+
+```
+public SolrSchemaResponseDTO update(String tableName, String name, SolrSchemaDTO solrSchemaDTO) {
+		log.debug("update Schema");
+		return solrSchemaServicePort.update(tableName, name, solrSchemaDTO);
+	}
+```
+
+
+### How to Delete schema  in client lib using Jar
+
+```
+
+public ResponseEntity<SolrSchemaResponseDTO> delete(
+			@PathVariable String tableName, 
+			@PathVariable String name) {
+		log.debug("Schema Delete");
+		SolrSchemaResponseDTO solrSchemaResponseDTO = deleteSolrSchema.delete(tableName, name);
+		if(solrSchemaResponseDTO.getStatusCode() == 200)
+			return ResponseEntity.ok().body(solrSchemaResponseDTO);
+		else
+			return ResponseEntity.status(HttpStatus.BAD_REQUEST).body(solrSchemaResponseDTO);
+		
+	}
+```
+*UseCase
+
+```
+public SolrSchemaResponseDTO delete(String tableName, String name) {
+		log.debug("Calling delete schema field Port");
+		return solrSchemaServicePort.delete(tableName, name);
+	}
+```
+
+### How to Get schema  in client lib using Jar
+
+```
+public ResponseEntity<SolrSchemaResponseDTO> get(
+			@PathVariable String tableName, 
+			@PathVariable String name) {
+		log.debug("get solar schema");
+		SolrSchemaResponseDTO solrResponseDTO = getSolarSchema.get(tableName, name);
+		if(solrResponseDTO.getStatusCode() == 200)
+			return ResponseEntity.status(HttpStatus.OK).body(solrResponseDTO);
+		else
+			return ResponseEntity.status(HttpStatus.BAD_REQUEST).body(solrResponseDTO);
+	}
+```
+
+* UseCase
+
+```
+public SolrSchemaResponseDTO get(String tableName, String name) {
+		log.debug("get Schema");
+		return solrSchemaServicePort.get(tableName, name);
+	}
 ```
 
