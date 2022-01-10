@@ -39,14 +39,19 @@
 ```
 
  dependencies {
-    classpath "com.gorylenko.gradle-git-properties:gradle-git-properties:2.4.0-rc1"
+	// Add local jar
+	implementation files('lib/saas-clientlib-fat-0.0.1-SNAPSHOT.jar')
     }
 
 ```
 
 
 
-## How to creating collection client lib
+## How to creating collection client lib using Jar
+
+
+
+
 
 ```
 
@@ -68,9 +73,11 @@ ResponseEntity<SolrResponseDTO> create(@RequestBody SolrCreateCollectionDTO solr
 
 ```
 
+```
+
 public SolrResponseDTO create(String collectionName, String sku) {
 		log.debug("create");
 		return solrCollectionServicePort.create(collectionName, sku);
 	}
 
-````
+```
