@@ -52,17 +52,7 @@
 * For creating collection we need to pass collectionName and Capacity plan
 
 For Example:-
-
-```
-
- "collectionName": "string",
-  "sku": "B"
-
-```
-
 * For creating collection we are using usecase . In the usecase there is create method which is taking collection name and capacity planning(sku)return solrCollectionServicePort
-
-
 
 ```
 
@@ -99,18 +89,12 @@ public SolrResponseDTO create(String collectionName, String sku) {
 ```
 
 
-## How to Update collection in client lib using Jar
+### How to Update collection in client lib using Jar
 
 * For Update collection we need to pass collectionName and collectionNewName .
 
 For Example:-
 
-```
-
-"collectionName": "string",
-  "collectionNewName": "string"
-
-```
 * For Update collection we are use RenameSolrCollection Usecase in that there is a method rename which is taking collectionName and collectionNewName and retrun solrCollectionServicePort
 
 ```
