@@ -49,10 +49,9 @@
 
 ### How to create collection in client lib using Jar
 
-* For creating collection we need to pass collectionName and Capacity plan
+* For creating collection we are using verb layer. In the verb layer there is create method which is taking collection Name and capacity planning(sku)return solrCollectionServicePort.
 
 For Example:-
-* For creating collection we are using usecase . In the usecase there is create method which is taking collection name and capacity planning(sku)return solrCollectionServicePort
 
 ```
 
@@ -77,8 +76,6 @@ public class SolrCreateCollectionDTO {
 * For Example:
 
 ```
-
-
 ResponseEntity<SolrResponseDTO> create(@RequestBody SolrCreateCollectionDTO solrCreateCollectionDTO) {
 
 		logger.debug("Solr Collection create");
@@ -96,11 +93,9 @@ ResponseEntity<SolrResponseDTO> create(@RequestBody SolrCreateCollectionDTO solr
 
 ```
 
-*  usecase 
+*  verb layer
 
 For Example :-
-
-
 ```
 
 public SolrResponseDTO create(String collectionName, String sku) {
@@ -113,11 +108,9 @@ public SolrResponseDTO create(String collectionName, String sku) {
 
 ### How to Update collection in client lib using Jar
 
-* For Update collection we need to pass collectionName and collectionNewName .
-
 For Example:-
 
-* For Update collection we are use RenameSolrCollection Usecase in that there is a method rename which is taking collectionName and collectionNewName and retrun solrCollectionServicePort
+* For Update collection we are use RenameSolrCollection verb layer in that there is a method rename which is taking collectionName and collectionNewName which is retrun solrCollectionServicePort.
 
 ```
 
@@ -139,7 +132,7 @@ For Example:-
 
 ```
 
-*  usecase 
+*  verb layer
 
 For Example :-
 
@@ -159,6 +152,8 @@ For Example :-
 ```
 
 ### How to Get collection in client lib using Jar
+
+*  For Get collection we are using verb layer. In the verb layer there is getCollections() method which is return all the collection 
 
 * For Example:
 
@@ -188,6 +183,8 @@ public ResponseEntity<SolrGetCollectionsResponseDTO> getAll() {
 ```
 
 ### How to Delete collection in client lib using Jar
+
+*   For Delete collection we are using verb layer. In the verb layer there is delete method which can take collectionName. 
 
 * For Example:
 
@@ -219,6 +216,7 @@ public ResponseEntity<SolrResponseDTO> delete(@PathVariable String collectionNam
 # Schema:-
 
 ### How to create schema  in client lib using Jar
+
 
 * For Example:
 
@@ -264,7 +262,7 @@ public ResponseEntity<SolrSchemaResponseDTO> create(
 	}
 
 ```
-* UseCase:-
+* verb layer:-
 ```
 public SolrSchemaResponseDTO create(String tableName,String name, SolrSchemaDTO newSolrSchemaDTO) {
 		log.debug("create Schema");
@@ -291,7 +289,7 @@ public ResponseEntity<SolrSchemaResponseDTO> update(
 			return ResponseEntity.status(HttpStatus.BAD_REQUEST).body(solrResponseDTO);
 	}
 ```
-* UseCase
+* verb layer:-
 
 ```
 public SolrSchemaResponseDTO update(String tableName, String name, SolrSchemaDTO solrSchemaDTO) {
@@ -317,7 +315,7 @@ public ResponseEntity<SolrSchemaResponseDTO> delete(
 		
 	}
 ```
-*UseCase
+* verb layer:-
 
 ```
 public SolrSchemaResponseDTO delete(String tableName, String name) {
@@ -341,7 +339,7 @@ public ResponseEntity<SolrSchemaResponseDTO> get(
 	}
 ```
 
-* UseCase
+* verb layer:-
 
 ```
 public SolrSchemaResponseDTO get(String tableName, String name) {
