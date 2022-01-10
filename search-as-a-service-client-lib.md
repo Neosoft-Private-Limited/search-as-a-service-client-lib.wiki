@@ -73,6 +73,7 @@ ResponseEntity<SolrResponseDTO> create(@RequestBody SolrCreateCollectionDTO solr
 
 ```
 
+* usecase
 ```
 
 public SolrResponseDTO create(String collectionName, String sku) {
