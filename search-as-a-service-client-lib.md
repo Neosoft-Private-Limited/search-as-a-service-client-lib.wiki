@@ -108,6 +108,10 @@ public SolrResponseDTO create(String collectionName, String sku) {
 
 ```
 
+*  usecase 
+
+For Example :-
+
 ```
 
 	public RenameSolrCollection(SolrCollectionServicePort solrCollectionServicePort) {
