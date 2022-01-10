@@ -87,3 +87,39 @@ public SolrResponseDTO create(String collectionName, String sku) {
 
 ```
 
+
+## How to Update collection client lib using Jar
+
+```
+
+	public ResponseEntity<SolrResponseDTO> rename(@RequestBody SolrRenameCollectionDTO solrRenameCollectionDTO) {
+
+		logger.debug("Solr Collection rename");
+
+		SolrResponseDTO solrResponseDTO = renameSolrCollection.rename(solrRenameCollectionDTO.getCollectionName(),
+				solrRenameCollectionDTO.getCollectionNewName());
+
+		if (solrResponseDTO.getStatusCode() == 200) {
+			return ResponseEntity.status(HttpStatus.OK).body(solrResponseDTO);
+		} else {
+			return ResponseEntity.status(HttpStatus.BAD_REQUEST).body(solrResponseDTO);
+		}
+	}
+
+```
+
+```
+
+	public RenameSolrCollection(SolrCollectionServicePort solrCollectionServicePort) {
+		this.solrCollectionServicePort = solrCollectionServicePort;
+	}
+
+	public SolrResponseDTO rename(String collectionName, String collectionNewName) {
+		log.debug("rename");
+		return solrCollectionServicePort.rename(collectionName, collectionNewName);
+	}
+
+}
+
+```
+
