@@ -75,7 +75,9 @@ ResponseEntity<SolrResponseDTO> create(@RequestBody SolrCreateCollectionDTO solr
 
 * usecase
 
-* For creating collection we are using usecase . In the usecase there is create method which is taking collection name and capacity planning(sku)
+* In the usecase there is create method which is taking collection name and capacity planning(sku)
+
+For Example 
 
 
 ```
