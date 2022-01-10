@@ -45,7 +45,7 @@
 
 ```
 
-
+# Collections
 
 ## How to create collection in client lib using Jar
 
