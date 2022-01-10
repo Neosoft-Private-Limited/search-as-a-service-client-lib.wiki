@@ -56,7 +56,7 @@ For Example:-
 ```
 
  "collectionName": "string",
-  "sku": "string"
+  "sku": "B"
 
 ```
 
@@ -111,7 +111,11 @@ For Example:-
   "collectionNewName": "string"
 
 ```
+* For Update collection we are use RenameSolrCollection Usecase in that there is a method rename which is taking collectionName and collectionNewName and retrun solrCollectionServicePort
+
 ```
+
+
 
 	public ResponseEntity<SolrResponseDTO> rename(@RequestBody SolrRenameCollectionDTO solrRenameCollectionDTO) {
 
