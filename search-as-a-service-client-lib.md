@@ -45,9 +45,9 @@
 
 ```
 
-# Collections
+## Collections
 
-## How to create collection in client lib using Jar
+### How to create collection in client lib using Jar
 
 * For creating collection we need to pass collectionName and Capacity plan
 
