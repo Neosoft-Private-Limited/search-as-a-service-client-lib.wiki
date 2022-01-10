@@ -46,4 +46,24 @@
 
 
 
-## creating collection
+## How to creating collection client lib
+
+```
+
+
+ResponseEntity<SolrResponseDTO> create(@RequestBody SolrCreateCollectionDTO solrCreateCollectionDTO) {
+
+		logger.debug("Solr Collection create");
+
+		SolrResponseDTO solrResponseDTO = createSolrCollection.create(solrCreateCollectionDTO.getCollectionName(),
+				solrCreateCollectionDTO.getSku());
+
+		if (solrResponseDTO.getStatusCode() == 200) {
+			return ResponseEntity.status(HttpStatus.OK).body(solrResponseDTO);
+		} else {
+			return ResponseEntity.status(HttpStatus.BAD_REQUEST).body(solrResponseDTO);
+		}
+
+	}
+
+```
