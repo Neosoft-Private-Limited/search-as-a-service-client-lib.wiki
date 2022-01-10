@@ -47,7 +47,7 @@
 
 
 
-## How to creating collection client lib using Jar
+## How to create collection in client lib using Jar
 
 * For creating collection we need to pass collectionName and Capacity plan
 
@@ -99,7 +99,7 @@ public SolrResponseDTO create(String collectionName, String sku) {
 ```
 
 
-## How to Update collection client lib using Jar
+## How to Update collection in client lib using Jar
 
 * For Update collection we need to pass collectionName and collectionNewName .
 
