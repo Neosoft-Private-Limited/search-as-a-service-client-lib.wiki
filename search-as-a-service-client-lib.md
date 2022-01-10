@@ -74,6 +74,8 @@ public class SolrCreateCollectionDTO {
 
 ```
 
+* For Example:
+
 ```
 
 
@@ -158,6 +160,9 @@ For Example :-
 
 ### How to Get collection in client lib using Jar
 
+* For Example:
+
+
 ```
 
 public ResponseEntity<SolrGetCollectionsResponseDTO> getAll() {
@@ -183,6 +188,8 @@ public ResponseEntity<SolrGetCollectionsResponseDTO> getAll() {
 ```
 
 ### How to Delete collection in client lib using Jar
+
+* For Example:
 
 ```
 
@@ -212,6 +219,8 @@ public ResponseEntity<SolrResponseDTO> delete(@PathVariable String collectionNam
 # Schema:-
 
 ### How to schema  in client lib using Jar
+
+* For Example:
 
 ```
 
