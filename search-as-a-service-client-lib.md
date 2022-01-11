@@ -348,3 +348,52 @@ public SolrSchemaResponseDTO get(String tableName, String name) {
 	}
 ```
 
+# DocumentUploads:-
+
+
+### How to Upload Documents  in client lib using Jar
+
+```
+public class SolrResponseDTO {
+
+    private int statusCode;
+    private String name;
+    private String message;
+
+    public SolrResponseDTO(String name) {
+        this.name = name;
+    }
+}
+
+```
+
+```
+
+public ResponseEntity<SolrResponseDTO> documents(@PathVariable String collectionName, @RequestBody String payload, @RequestParam boolean isNRT) {
+
+        log.debug("Solr documents add");
+
+        Instant start = Instant.now();
+        SolrResponseDTO solrResponseDTO=createSolrDocument.addDocuments(collectionName, payload, isNRT);
+        Instant end = Instant.now();
+        Duration timeElapsed = Duration.between(start, end);
+        String result="Time taken: "+timeElapsed.toMillis()+" milliseconds";
+       log.debug(result);
+
+        if(solrResponseDTO.getStatusCode()==200){
+            return ResponseEntity.status(HttpStatus.OK).body(solrResponseDTO);
+        }else{
+            return ResponseEntity.status(HttpStatus.BAD_REQUEST).body(solrResponseDTO);
+        }
+
+```
+
+* verb layer:-
+
+```
+   public SolrResponseDTO addDocuments(String collectionName, String payload, boolean isNRT) {
+        log.debug("create");
+        return solrDocumentServicePort.addDocuments(collectionName, payload, isNRT);
+    }
+
+```
