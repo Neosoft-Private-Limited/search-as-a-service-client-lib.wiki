@@ -353,6 +353,10 @@ public SolrSchemaResponseDTO get(String tableName, String name) {
 
 ### How to Upload Documents  in client lib using Jar
 
+* For Upload Documents  we are using verb layer. In the verb layer there is create method which is taking collection Name and NRT and payload return solrCollectionServicePort.
+
+For Example:-
+
 ```
 public class SolrResponseDTO {
 
