@@ -62,13 +62,6 @@ public class SolrCreateCollectionDTO {
 
     private String collectionName;
     private String sku;
-
-    public SolrCreateCollectionDTO(String collectionName, String sku) {
-        this.collectionName = collectionName;
-        this.sku = sku;
-    }
-
-
 }
 
 ```
@@ -137,11 +130,6 @@ For Example:-
 For Example :-
 
 ```
-
-	public RenameSolrCollection(SolrCollectionServicePort solrCollectionServicePort) {
-		this.solrCollectionServicePort = solrCollectionServicePort;
-	}
-
 	public SolrResponseDTO rename(String collectionName, String collectionNewName) {
 		log.debug("rename");
 		return solrCollectionServicePort.rename(collectionName, collectionNewName);
@@ -230,18 +218,7 @@ public class SolrSchemaResponseDTO {
 	private String name;
 	private SolrFieldDTO[] attributes;
 	private int statusCode;
-	public SolrSchemaResponseDTO(SolrSchemaResponseDTO solrSchemaResponseDto) {
-		this.tableName = solrSchemaResponseDto.getTableName();
-		this.name=solrSchemaResponseDto.getName();
-		this.attributes=solrSchemaResponseDto.getAttributes();
-		this.statusCode=solrSchemaResponseDto.getStatusCode();
-	}
 	
-	public SolrSchemaResponseDTO(String tableName, String name, SolrFieldDTO[] attributes) {
-		this.tableName = tableName;
-		this.name = name;
-		this.attributes = attributes;
-	}
 	
 }
 ```
@@ -363,10 +340,6 @@ public class SolrResponseDTO {
     private int statusCode;
     private String name;
     private String message;
-
-    public SolrResponseDTO(String name) {
-        this.name = name;
-    }
 }
 
 ```
