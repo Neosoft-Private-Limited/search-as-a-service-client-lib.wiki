@@ -47,7 +47,7 @@
 
 # Collections:-
 
-### How to create collection in client lib using Jar
+### How to create table in client lib using Jar
 
 * For creating collection we are using verb layer. In the verb layer there is create method which is taking collection Name and capacity planning(sku)return solrCollectionServicePort.
 
@@ -99,7 +99,7 @@ public SolrResponseDTO create(String collectionName, String sku) {
 ```
 
 
-### How to Update collection in client lib using Jar
+### How to Update table in client lib using Jar
 
 For Example:-
 
@@ -139,7 +139,7 @@ For Example :-
 
 ```
 
-### How to Get collection in client lib using Jar
+### How to Get table in client lib using Jar
 
 *  For Get collection we are using verb layer. In the verb layer there is getCollections() method which is return all the collection 
 
