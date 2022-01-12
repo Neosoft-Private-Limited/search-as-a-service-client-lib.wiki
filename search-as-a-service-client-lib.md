@@ -51,6 +51,8 @@
 
 * For creating collection we are using verb layer. In the verb layer there is create method which is taking collection Name and capacity planning(sku)return solrCollectionServicePort.
 
+
+
 For Example:-
 
 ```
