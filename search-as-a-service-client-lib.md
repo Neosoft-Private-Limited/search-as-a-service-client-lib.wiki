@@ -224,8 +224,10 @@ public ResponseEntity<SolrResponseDTO> delete(@PathVariable String collectionNam
 ### How to create schema  in client lib using Jar
 
 
+
 * For Example:
 
+*  we are creating  Entity class SolrSchemaResponseDTO with four parameters tableName , name , statusCode and  attributes for schema .
 ```
 @Data
 @NoArgsConstructor
@@ -240,6 +242,10 @@ public class SolrSchemaResponseDTO {
 	
 }
 ```
+
+* For this api we are creating  schema, so for that we have write create method and passing SolrSchemaDTO and calling  verb layer.
+
+
 ```
 public ResponseEntity<SolrSchemaResponseDTO> create(
 			@RequestBody SolrSchemaDTO newSolrSchemaDTO) {
@@ -258,6 +264,10 @@ public ResponseEntity<SolrSchemaResponseDTO> create(
 
 ```
 * verb layer:-
+
+* In this verb layer  we have a method create  which is taking parameter tableName , name,  and SolrSchemaDTO which is return ServicePort and calling  service method for create the schema.
+
+
 ```
 public SolrSchemaResponseDTO create(String tableName,String name, SolrSchemaDTO newSolrSchemaDTO) {
 		log.debug("create Schema");
@@ -268,6 +278,8 @@ public SolrSchemaResponseDTO create(String tableName,String name, SolrSchemaDTO 
 ```
 
 ### How to Update schema  in client lib using Jar
+
+* For this api we are updating schema, so for that we have write update method and passing SolrSchemaDTO and calling  verb layer.
 
 ```
 public ResponseEntity<SolrSchemaResponseDTO> update(
@@ -286,6 +298,8 @@ public ResponseEntity<SolrSchemaResponseDTO> update(
 ```
 * verb layer:-
 
+* In this verb layer  we have a method update which is taking parameter tableName , name,  and SolrSchemaDTO which is return ServicePort and calling  service method for update the schema.
+
 ```
 public SolrSchemaResponseDTO update(String tableName, String name, SolrSchemaDTO solrSchemaDTO) {
 		log.debug("update Schema");
@@ -295,6 +309,8 @@ public SolrSchemaResponseDTO update(String tableName, String name, SolrSchemaDTO
 
 
 ### How to Delete schema  in client lib using Jar
+
+* For this api we are Deleting schema, so for that we have write delete method and passing SolrSchemaDTO and calling  verb layer.
 
 ```
 
@@ -312,6 +328,10 @@ public ResponseEntity<SolrSchemaResponseDTO> delete(
 ```
 * verb layer:-
 
+
+* In this verb layer  we have a method delete which is taking parameter tableName and  name which is return ServicePort and calling  service method for delete the schema.
+
+
 ```
 public SolrSchemaResponseDTO delete(String tableName, String name) {
 		log.debug("Calling delete schema field Port");
@@ -320,6 +340,8 @@ public SolrSchemaResponseDTO delete(String tableName, String name) {
 ```
 
 ### How to Get schema  in client lib using Jar
+
+* For this api we are Get schema, so for that we have write Get method and passing SolrSchemaDTO and calling  verb layer.
 
 ```
 public ResponseEntity<SolrSchemaResponseDTO> get(
@@ -336,6 +358,8 @@ public ResponseEntity<SolrSchemaResponseDTO> get(
 
 * verb layer:-
 
+* In this verb layer  we have a method get which is taking parameter tableName and  name which is return ServicePort and calling  service method for get the schema.
+
 ```
 public SolrSchemaResponseDTO get(String tableName, String name) {
 		log.debug("get Schema");
@@ -346,11 +370,17 @@ public SolrSchemaResponseDTO get(String tableName, String name) {
 # DocumentUploads:-
 
 
+
 ### How to Upload Documents  in client lib using Jar
+
+* For this api we are DocumentUploads , so for that we have write Get method and passing SolrSchemaDTO and calling  verb layer.
 
 * For Upload Documents  we are using verb layer. In the verb layer there is create method which is taking collection Name and NRT and payload return solrCollectionServicePort.
 
 For Example:-
+
+
+*  we are creating  Entity class SolrResponseDTO with three parameters statusCode, name , message for  Upload Documents .
 
 ```
 public class SolrResponseDTO {
@@ -361,6 +391,8 @@ public class SolrResponseDTO {
 }
 
 ```
+
+* For this api we are upload documents, so for that we have write documents method and passing payload and isNRT calling  verb layer
 
 ```
 
@@ -384,6 +416,8 @@ public ResponseEntity<SolrResponseDTO> documents(@PathVariable String collection
 ```
 
 * verb layer:-
+
+* In this verb layer  we have a method addDocuments which is taking parameter collectionName , payload and  isNRT which is return ServicePort and calling  service method for addDocuments.
 
 ```
    public SolrResponseDTO addDocuments(String collectionName, String payload, boolean isNRT) {
