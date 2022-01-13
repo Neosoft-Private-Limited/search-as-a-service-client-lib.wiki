@@ -62,7 +62,7 @@ For Example:-
 @EqualsAndHashCode
 public class SolrCreateCollectionDTO {
 
-    private String collectionName;
+   private String collectionName;
     private String sku;
 }
 
