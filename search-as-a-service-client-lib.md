@@ -49,11 +49,15 @@
 
 ### How to create table in client lib using Jar
 
+
 * For creating collection we are using verb layer. In the verb layer there is create method which is taking collection Name and capacity planning(sku)return solrCollectionServicePort.
 
 
 
+
 For Example:-
+
+*  we are creating  class SolrCreateCollectionDTO  with two parameters collectionName and sku for capacity planning.
 
 ```
 
@@ -62,13 +66,15 @@ For Example:-
 @EqualsAndHashCode
 public class SolrCreateCollectionDTO {
 
-   private String collectionName;
+    private String collectionName;
     private String sku;
 }
 
 ```
 
-* For Example:
+* For Example:-
+
+* For this api we are creating  table, so for that we have write create method and passing SolrCreateCollectionDTO and calling  verb layer.
 
 ```
 ResponseEntity<SolrResponseDTO> create(@RequestBody SolrCreateCollectionDTO solrCreateCollectionDTO) {
@@ -89,6 +95,8 @@ ResponseEntity<SolrResponseDTO> create(@RequestBody SolrCreateCollectionDTO solr
 ```
 
 *  verb layer
+
+* In this verb layer  we have a method create  which is taking parameter collectionName and sku Capacity planning and return ServicePort which is calling  service method for create the table.
 
 For Example :-
 ```
