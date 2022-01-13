@@ -34,7 +34,7 @@
 
 * Add dependencies in dependencies section
 
-* For Example:
+* For Example:-
 
 ```
 
@@ -94,7 +94,7 @@ ResponseEntity<SolrResponseDTO> create(@RequestBody SolrCreateCollectionDTO solr
 
 ```
 
-*  verb layer
+*  verb layer:-
 
 * In this verb layer  we have a method create  which is taking parameter collectionName and sku Capacity planning and return ServicePort which is calling  service method for create the table.
 
@@ -114,6 +114,7 @@ public SolrResponseDTO create(String collectionName, String sku) {
 For Example:-
 
 * For Update collection we are use RenameSolrCollection verb layer in that there is a method rename which is taking collectionName and collectionNewName which is retrun solrCollectionServicePort.
+
 
 ```
 
@@ -135,7 +136,9 @@ For Example:-
 
 ```
 
-*  verb layer
+*  verb layer:-
+
+* In this verb layer  we have a method rename which is taking parameter collectionName and collectionNewName  and return ServicePort which is calling  service method for rename the table.
 
 For Example :-
 
@@ -153,9 +156,7 @@ For Example :-
 
 *  For Get collection we are using verb layer. In the verb layer there is getCollections() method which is return all the collection 
 
-* For Example:
-
-
+* For Example:-
 ```
 
 public ResponseEntity<SolrGetCollectionsResponseDTO> getAll() {
@@ -170,7 +171,9 @@ public ResponseEntity<SolrGetCollectionsResponseDTO> getAll() {
 	}
 
 ```
+*  verb layer:-
 
+* In this verb layer  we have a method getCollections  which  return ServicePort and calling  service method for getCollections of the table.
 ```
     public SolrGetCollectionsResponseDTO getCollections() {
         log.debug("getCollections");
@@ -203,6 +206,11 @@ public ResponseEntity<SolrResponseDTO> delete(@PathVariable String collectionNam
 	}
 
 ```
+
+*  verb layer:-
+
+* In this verb layer  we have a method delete which is taking parameter collectionName and return ServicePort which is calling  service method for delete the table.
+
 ```
 
  public SolrResponseDTO delete(String collectionName) {
