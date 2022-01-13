@@ -45,7 +45,7 @@
 
 ```
 
-# Collections:-
+# Tables:-
 
 ### How to create table in client lib using Jar
 
