@@ -10,7 +10,7 @@
 
 * Right click on your project->Build Path->Configure Build Path.
 
-* Click on  libraries (its generally .jar file).
+* Click on libraries (its generally .jar file).
 
 * Select Add External JARs.
 
