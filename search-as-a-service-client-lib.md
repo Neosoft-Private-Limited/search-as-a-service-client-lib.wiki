@@ -1,3 +1,7 @@
+# Architecture
+
+![Architecture](https://user-images.githubusercontent.com/87525355/149464938-e6f994f5-8896-478c-b0bc-e34ed31cd74b.png)
+
 # How To Import client lib Jar in Eclipse IDE
 
 * There are two method to import client lib Jar in Eclipse IDE are given below 👎 
