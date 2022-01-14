@@ -43,7 +43,12 @@
 	implementation files('lib/saas-clientlib-fat-0.0.1-SNAPSHOT.jar')
     }
 
+
 ```
+# WorkFlow:-
+
+![Ingress CL MS](https://user-images.githubusercontent.com/87525355/149464262-e09d74c5-61e2-4db9-8e4a-f8b4034c4bb4.png)
+
 
 # Tables:-
 
@@ -369,7 +374,7 @@ public SolrSchemaResponseDTO get(String tableName, String name) {
 
 # DocumentUploads:-
 
-
+![NRT](https://user-images.githubusercontent.com/87525355/149464476-8850ef9c-16a7-4348-8666-99bc9130633f.png)
 
 ### How to Upload Documents  in client lib using Jar
 
@@ -381,6 +386,8 @@ For Example:-
 
 
 *  we are creating  Entity class SolrResponseDTO with three parameters statusCode, name , message for  Upload Documents .
+
+![NRT False](https://user-images.githubusercontent.com/87525355/149464632-657fc2a0-edb5-4c55-9ce6-b7fc3a1a2747.png)
 
 ```
 public class SolrResponseDTO {
