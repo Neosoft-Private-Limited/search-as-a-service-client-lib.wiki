@@ -59,7 +59,7 @@
 ### How to create table in client lib using Jar
 
 
-* For creating collection we are using verb layer. In the verb layer there is create method which is taking collection Name and capacity planning(sku)return solrCollectionServicePort.
+* For creating tables we are using verb layer. In the verb layer there is create method which is taking collection Name and capacity planning(sku)return solrCollectionServicePort.
 
 
 
@@ -122,7 +122,7 @@ public SolrResponseDTO create(String collectionName, String sku) {
 
 For Example:-
 
-* For Update collection we are use RenameSolrCollection verb layer in that there is a method rename which is taking collectionName and collectionNewName which is retrun solrCollectionServicePort.
+* For Update tables we are use RenameSolrCollection verb layer in that there is a method rename which is taking collectionName and collectionNewName which is retrun solrCollectionServicePort.
 
 
 ```
@@ -163,7 +163,7 @@ For Example :-
 
 ### How to Get table in client lib using Jar
 
-*  For Get collection we are using verb layer. In the verb layer there is getCollections() method which is return all the collection 
+*  For Get tables we are using verb layer. In the verb layer there is getCollections() method which is return all the collection 
 
 * For Example:-
 ```
@@ -192,7 +192,7 @@ public ResponseEntity<SolrGetCollectionsResponseDTO> getAll() {
 
 ```
 
-### How to Delete collection in client lib using Jar
+### How to Delete table in client lib using Jar
 
 *   For Delete collection we are using verb layer. In the verb layer there is delete method which can take collectionName. 
 
