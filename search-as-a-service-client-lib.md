@@ -134,24 +134,48 @@ public class ManageTableResponseDTO {
 
 
 
+### How to DELETE Table by Importing  JAR
+
+
+* For DELETE a Table we are using the service layer, In the service layer, there is an update method which is taking two parameter tableName and ManageTableDTO.
+
+
+
+```
+@Data
+@NoArgsConstructor
+@EqualsAndHashCode
+@Builder
+@AllArgsConstructor
+public class ResponseDTO {
+
+    private int statusCode;
+    private String name;
+    private String message;
+}
+
+```
 
 
 
 
+* For Example:-
 
+* For this API we are updating a table, so for that, we have to write an update method and pass ManageTableDTO.
 
+```
+	public ResponseEntity<ResponseDTO> delete(
 
+			@PathVariable String tableName) {
+		ResponseDTO solrSchemaResponseDTO = manageTableServicePort.delete(tableName);
+		if (solrSchemaResponseDTO.getStatusCode() == 200)
+			return ResponseEntity.ok().body(solrSchemaResponseDTO);
+		else
+			return ResponseEntity.status(HttpStatus.BAD_REQUEST).body(solrSchemaResponseDTO);
 
+	}
 
-
-
-
-
-
-
-
-
-
+```
 
 
 
