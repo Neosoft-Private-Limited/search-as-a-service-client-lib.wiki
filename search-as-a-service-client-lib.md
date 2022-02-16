@@ -3,7 +3,7 @@
 
 * There are two methods to import client lib Jar in Eclipse IDE are given below 👎 
 
-### Method:-1
+### Method 1
 
 * Right click on your project->Build Path->Configure Build Path.
 
@@ -15,7 +15,7 @@
 
 * Click and Apply and Ok.
 
-### Method:-2
+### Method 2
 
 * Right click on your project->properties->java build path
 
