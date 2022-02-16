@@ -285,18 +285,26 @@ public class TableSchemaResponseDTO {
 
 ```
 # DocumentUploads:-
-### How to Upload NRT Documents By Importing  JAR 
 
-* For this API we are DocumentUploads, so for that, we have to write the Get method and pass SolrSchemaDTO and call the verb layer.
+### How to UPLOAD NRT Documents By Importing  JAR 
 
-* For Upload Documents we are using the verb layer. In the verb layer there is create method which is taking collection Name and NRT and payload return solrCollectionServicePort.
+* For Upload Documents we are using the service layer. there is the addDocuments method which is taking Three parameters which are collectionName, ClientID, and NRT Documents.
 
+* In the NRT Documents  we are passing String  as a JSON Array Formate
+ 
 For Example:-
 
+```
+[
+  {
+    "id" : 24,
+    "color" : blue,
+    "author" : "asdfasdf"   
+  }
+]
+```
 
-*  we are creating  Entity class SolrResponseDTO with three parameters statusCode, name , message for  Upload Documents .
-
-
+*  We are creating  Entity class ResponseDTO with three parameters statusCode, name, message.
 
 ```
 @Data
