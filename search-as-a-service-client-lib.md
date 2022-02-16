@@ -288,7 +288,7 @@ public class TableSchemaResponseDTO {
 
 ![NRT](https://user-images.githubusercontent.com/87525355/149464476-8850ef9c-16a7-4348-8666-99bc9130633f.png)
 
-### How to Upload NRT Documents  Importing  JAR 
+### How to Upload NRT Documents By Importing  JAR 
 
 * For this API we are DocumentUploads, so for that, we have to write the Get method and pass SolrSchemaDTO and call the verb layer.
 
@@ -331,7 +331,7 @@ public class ResponseDTO {
 
 ```
  
-### How to Upload Documents  Importing  JAR 
+### How to Upload Documents By Importing  JAR 
 
 ```
 @Data
