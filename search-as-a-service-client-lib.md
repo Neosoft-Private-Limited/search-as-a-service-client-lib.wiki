@@ -96,6 +96,105 @@ public class ManageTableDTO {
 
 ```
 
+### How to UPDATE Table by Importing  JAR
+
+* For updating a Table we are using the service layer, In the service layer, there is an update method which is taking two parameter tableName and ManageTableDTO.
+
+```
+
+@Data
+@NoArgsConstructor
+@EqualsAndHashCode
+public class ManageTableResponseDTO {
+
+	private String tableName;
+	private String name;
+	private List<SchemaFieldDTO> attributes;
+	private int statusCode;
+
+}
+```
+
+* For Example:-
+
+* For this API we are updating a table, so for that, we have to write an update method and pass ManageTableDTO.
+
+```
+	public ResponseEntity<ManageTableResponseDTO> update(@PathVariable String tableName,
+			@RequestBody SchemaDTO newSchemaDTO) {
+		ManageTableResponseDTO solrSchemaDTO = manageTableServicePort.update(tableName, newSchemaDTO);
+		ManageTableResponseDTO solrResponseDTO = new ManageTableResponseDTO(solrSchemaDTO);
+		if (solrResponseDTO.getStatusCode() == 200)
+			return ResponseEntity.status(HttpStatus.OK).body(solrResponseDTO);
+		else
+			return ResponseEntity.status(HttpStatus.BAD_REQUEST).body(solrResponseDTO);
+	}
+
+```
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 # DocumentUploads:-
 
 ![NRT](https://user-images.githubusercontent.com/87525355/149464476-8850ef9c-16a7-4348-8666-99bc9130633f.png)
