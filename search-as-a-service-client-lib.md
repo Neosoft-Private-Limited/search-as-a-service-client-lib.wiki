@@ -1,7 +1,7 @@
 
 # How To Import Jar in Eclipse IDE
 
-* There are two methods to import client lib Jar in Eclipse IDE are given below 👎 
+* There are two methods to import client lib Jar in Eclipse IDE are given below 
 
 ### Method 1
 
