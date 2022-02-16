@@ -1,6 +1,3 @@
-# Architecture
-
-![Architecture](https://user-images.githubusercontent.com/87525355/149464938-e6f994f5-8896-478c-b0bc-e34ed31cd74b.png)
 
 # How To Import client lib Jar in Eclipse IDE
 
@@ -49,16 +46,34 @@
 
 
 ```
-# WorkFlow:-
-
-![Ingress CL MS](https://user-images.githubusercontent.com/87525355/149464262-e09d74c5-61e2-4db9-8e4a-f8b4034c4bb4.png)
-
-
 # ManageTables 
 
 ### How to CREATE a ManageTable in client lib using Jar
 
+* For creating ManageTable we are using the verb layer. In the verb layer, there is create a method which is taking collection Name and capacity planning(SKU)return solrCollectionServicePort.
 
+For Example:-
+
+*  We are creating the class ManageTableDTO with parameters tableName, SKU, schemaName,attributes.
+
+```
+
+@Data
+@NoArgsConstructor
+@AllArgsConstructor
+@EqualsAndHashCode
+public class ManageTableDTO {
+	private int responseStatusCode;
+	private String responseMessage;
+
+	private String tableName;
+	private String sku;
+	private String schemaName;
+	private List<SchemaFieldDTO> attributes;
+
+}
+
+```
 
 # Tables:-
 
@@ -66,8 +81,6 @@
 
 
 * For creating tables we are using verb layer. In the verb layer, there is create a method which is taking collection Name and capacity planning(sku)return solrCollectionServicePort.
-
-
 
 
 For Example:-
