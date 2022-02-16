@@ -289,7 +289,7 @@ public class TableSchemaResponseDTO {
 
 ### How to Upload NRT Documents By Importing  JAR 
 
-* For Upload Documents we are using the service layer. there is the addDocuments method which is taking Three parameters which are collectionName, ClientID, and NRT Documents.
+* For Upload Documents we are using the service layer. in the service, there is a  documents method which is taking Three parameters which are collectionName, ClientID, and NRT Documents.
 
 * In the NRT Documents  we are passing String  as a JSON Array Formate
  
@@ -305,7 +305,7 @@ For Example:-
 ]
 ```
 
-*  We are creating  Entity class ResponseDTO with three parameters statusCode, name, message.
+*  We are creating  Entity class ResponseDTO with three parameters statusCode, name, responseMessage.
 
 ```
 @Data
@@ -321,7 +321,7 @@ public class ResponseDTO {
 }
 ```
 
-* For this API we are uploading documents, so for that, we have written documents method and passing payload and NRT calling  Service layer.
+* For this API we are uploading documents, so for that, we have written documents method and passing payload, clientID and tableName calling  Service layer.
 
 ```
 
