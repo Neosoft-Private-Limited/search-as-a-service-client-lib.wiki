@@ -54,7 +54,7 @@
 
 For Example:-
 
-*  We are creating the class ManageTableDTO with parameters tableName, SKU, schemaName,attributes.
+*  We are creating the entity class ManageTableDTO with parameters tableName, SKU, schemaName,attributes.
 
 ```
 
@@ -113,6 +113,7 @@ public class ManageTableResponseDTO {
 	private int statusCode;
 
 }
+
 ```
 
 * For Example:-
