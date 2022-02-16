@@ -288,7 +288,7 @@ public class TableSchemaResponseDTO {
 
 ![NRT](https://user-images.githubusercontent.com/87525355/149464476-8850ef9c-16a7-4348-8666-99bc9130633f.png)
 
-### How to Upload Documents  in client lib using Jar
+### How to Upload NRT Documents  Importing  JAR 
 
 * For this API we are DocumentUploads, so for that, we have to write the Get method and pass SolrSchemaDTO and call the verb layer.
 
@@ -302,46 +302,63 @@ For Example:-
 ![NRT False](https://user-images.githubusercontent.com/87525355/149464632-657fc2a0-edb5-4c55-9ce6-b7fc3a1a2747.png)
 
 ```
-public class SolrResponseDTO {
+@Data
+@NoArgsConstructor
+@EqualsAndHashCode
+@Builder
+@AllArgsConstructor
+public class ResponseDTO {
 
     private int statusCode;
     private String name;
-    private String message;
+    private String responseMessage;
 }
-
 ```
 
 * For this api we are upload documents, so for that we have write documents method and passing payload and isNRT calling  verb layer
 
 ```
 
-public ResponseEntity<SolrResponseDTO> documents(@PathVariable String collectionName, @RequestBody String payload, @RequestParam boolean isNRT) {
-
-        log.debug("Solr documents add");
-
-        Instant start = Instant.now();
-        SolrResponseDTO solrResponseDTO=createSolrDocument.addDocuments(collectionName, payload, isNRT);
-        Instant end = Instant.now();
-        Duration timeElapsed = Duration.between(start, end);
-        String result="Time taken: "+timeElapsed.toMillis()+" milliseconds";
-       log.debug(result);
-
+    public ResponseEntity<ResponseDTO> documents(@PathVariable String tableName, @RequestBody String payload,@PathVariable int clientid){
+     ResponseDTO solrResponseDTO= inputDocumentService.addDocuments(tableName, payload, clientid);
         if(solrResponseDTO.getStatusCode()==200){
             return ResponseEntity.status(HttpStatus.OK).body(solrResponseDTO);
         }else{
             return ResponseEntity.status(HttpStatus.BAD_REQUEST).body(solrResponseDTO);
         }
 
-```
-
-* verb layer:-
-
-* In this verb layer  we have a method addDocuments which is taking parameter collectionName , payload and  isNRT which is return ServicePort and calling  service method for addDocuments.
+    }
 
 ```
-   public SolrResponseDTO addDocuments(String collectionName, String payload, boolean isNRT) {
-        log.debug("create");
-        return solrDocumentServicePort.addDocuments(collectionName, payload, isNRT);
+ 
+### How to Upload Documents  Importing  JAR 
+
+```
+@Data
+@NoArgsConstructor
+@EqualsAndHashCode
+@Builder
+@AllArgsConstructor
+public class ResponseDTO {
+
+    private int statusCode;
+    private String name;
+    private String responseMessage;
+}
+
+```
+
+
+```
+
+    public ResponseEntity<ResponseDTO> documents(@PathVariable String tableName, @RequestBody String payload,@PathVariable int clientid){
+     ResponseDTO solrResponseDTO= inputDocumentService.addDocument(tableName, payload, clientid);
+        if(solrResponseDTO.getStatusCode()==200){
+            return ResponseEntity.status(HttpStatus.OK).body(solrResponseDTO);
+        }else{
+            return ResponseEntity.status(HttpStatus.BAD_REQUEST).body(solrResponseDTO);
+        }
+
     }
 
 ```
