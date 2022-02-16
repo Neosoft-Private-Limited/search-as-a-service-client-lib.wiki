@@ -98,7 +98,7 @@ public class ManageTableDTO {
 
 ### How to UPDATE Table by Importing  JAR
 
-* For updating a Table we are using the service layer, In the service layer, there is an update method which is taking two parameter tableName and ManageTableDTO.
+* For updating a Table we are using the service layer, In the service layer, there is an update method which is taking parameter tableName and attributes, name, and statusCode.
 
 ```
 
@@ -138,7 +138,7 @@ public class ManageTableResponseDTO {
 ### How to DELETE Table by Importing  JAR
 
 
-* For DELETE a Table we are using the service layer, In the service layer, there is an update method which is taking two parameter tableName and ManageTableDTO.
+* For DELETE a Table we are using the service layer, In the service layer, there is a DELETE method which is taking parameter tableName.
 
 
 
@@ -156,13 +156,9 @@ public class ResponseDTO {
 }
 
 ```
-
-
-
-
 * For Example:-
 
-* For this API we are updating a table, so for that, we have to write an update method and pass ManageTableDTO.
+* For this API we are deleting a table, so for that, we have to write a delete method and pass ManageTableDTO.
 
 ```
 	public ResponseEntity<ResponseDTO> delete(
@@ -183,7 +179,7 @@ public class ResponseDTO {
 
 ### How to GET Table by Importing  JAR
 
-* For getting a Table we are using the service layer, In the service layer, there is an update method which is taking two parameter tableName and ManageTableDTO.
+* For getting a Table we are using the service layer, In the service layer, there is a GET method which is retrieving the data.
 
 
 ```
@@ -199,7 +195,7 @@ public class GetListItemsResponseDTO {
 
 ```
 
-* For this API we are updating a table, so for that, we have to write an update method and pass ManageTableDTO.
+* For this API we are getting a table, so for that, we have to write a Get method.
 
 ```
 
@@ -221,7 +217,7 @@ public class GetListItemsResponseDTO {
 
 ### How to GET capacityplans by Importing  JAR 
 
-* For getting a Table we are using the service layer, In the service layer, there is an update method which is taking two parameter tableName and ManageTableDTO.
+* For getting capacityplans we are using the service layer, In the service layer,
 
 
 ```
@@ -236,7 +232,7 @@ public class GetManageCapacityPlanDTO {
 ```
 * For Example:-
 
-* For this API we are updating a table, so for that, we have to write an update method and pass ManageTableDTO.
+* For this API we are getting all the capacityplans so for that, we have to write an capacityPlans method.
 
 ```
 
