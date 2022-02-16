@@ -48,9 +48,9 @@
 ```
 # ManageTables 
 
-### How to CREATE a ManageTable in client lib using Jar
+### How to CREATE Table by Importing JAR
 
-* For creating ManageTable we are using the verb layer. In the verb layer, there is create a method which is taking collection Name and capacity planning(SKU)return solrCollectionServicePort.
+* For creating a Table we are using the service layer. In the verb layer, there is create a method which is taking collection Name and capacity planning(SKU)return solrCollectionServicePort.
 
 For Example:-
 
