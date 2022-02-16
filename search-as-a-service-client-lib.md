@@ -335,6 +335,10 @@ public class ResponseDTO {
  
 ### How to Upload Documents By Importing  JAR 
 
+* For Upload Documents we are using the service layer. in the service, there is a  documents method which is taking Three parameters which are collectionName, ClientID, and NRT Documents.
+
+*  We are creating  Entity class ResponseDTO with three parameters statusCode, name, responseMessage.
+
 ```
 @Data
 @NoArgsConstructor
@@ -350,6 +354,7 @@ public class ResponseDTO {
 
 ```
 
+*  We are creating  Entity class ResponseDTO with three parameters statusCode, name, responseMessage
 
 ```
 
