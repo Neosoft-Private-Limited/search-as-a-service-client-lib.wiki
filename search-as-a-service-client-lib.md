@@ -1,5 +1,5 @@
 
-# How To Import client lib Jar in Eclipse IDE
+# How To Import Jar in Eclipse IDE
 
 * There are two methods to import client lib Jar in Eclipse IDE are given below 👎 
 
@@ -27,7 +27,7 @@
 
 * Click and Apply and Ok.
 
-# Add dependencies
+### Add dependencies
 
 * After Adding the jar File we need to add dependencies in the build.gradle file.
 
