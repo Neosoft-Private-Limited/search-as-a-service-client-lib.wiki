@@ -48,9 +48,9 @@
 ```
 # ManageTables 
 
-### How to CREATE Table by Importing JAR
+### How to CREATE Table by Importing  JAR
 
-* For creating a Table we are using the service layer. In the verb layer, there is create a method which is taking collection Name and capacity planning(SKU)return solrCollectionServicePort.
+* For CREATE a Table we are using the service layer, In the service layer, there is create a method which is taking two parameter tableName and ManageTableDTO.
 
 For Example:-
 
@@ -74,7 +74,25 @@ public class ManageTableDTO {
 }
 
 ```
+* For Example:-
 
+* For this API we are creating a table, so for that, we have to write create method and pass ManageTableDTO.
+
+
+```
+
+	ResponseEntity<ManageTableDTO> create(
+
+		@RequestBody ManageTableDTO newSolrSchemaDTO) {
+
+		ManageTableDTO manageTableDTO= manageServicePort.create(newSolrSchemaDTO.getTableName(),
+				newSolrSchemaDTO);
+		
+		if (solrResponseDTO.getResponseStatusCode() == 200)
+			return ResponseEntity.status(HttpStatus.OK).body(solrResponseDTO);
+		else
+			return ResponseEntity.status(HttpStatus.BAD_REQUEST).body(solrResponseDTO);
+	}
 
 ```
 
@@ -84,9 +102,9 @@ public class ManageTableDTO {
 
 ### How to Upload Documents  in client lib using Jar
 
-* For this api we are DocumentUploads , so for that we have write Get method and passing SolrSchemaDTO and calling  verb layer.
+* For this API we are DocumentUploads, so for that, we have to write the Get method and pass SolrSchemaDTO and call the verb layer.
 
-* For Upload Documents  we are using verb layer. In the verb layer there is create method which is taking collection Name and NRT and payload return solrCollectionServicePort.
+* For Upload Documents we are using the verb layer. In the verb layer there is create method which is taking collection Name and NRT and payload return solrCollectionServicePort.
 
 For Example:-
 
