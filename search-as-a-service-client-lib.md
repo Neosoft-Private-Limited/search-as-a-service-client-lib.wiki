@@ -218,24 +218,34 @@ public class GetListItemsResponseDTO {
 ```
 
 
+### How to GET capacityplans by Importing  JAR 
+
+* For getting a Table we are using the service layer, In the service layer, there is an update method which is taking two parameter tableName and ManageTableDTO.
 
 
+```
+@Data
+@NoArgsConstructor
+@EqualsAndHashCode
+public class GetManageCapacityPlanDTO {
+
+	 private List<CapacityPlanDTO> plans;
+}
+
+```
+* For Example:-
+
+* For this API we are updating a table, so for that, we have to write an update method and pass ManageTableDTO.
+
+```
 
 
-
-
-
-
-
-
-
-
-
-
-
-
-
-
+	@GetMapping("/capacity-plans")
+	public ResponseEntity<GetManageCapacityPlanDTO> capacityPlans() {
+		GetManageCapacityPlanDTO getCapacityPlanDTO = manageTableServicePort.capacityPlans();
+          return ResponseEntity.status(HttpStatus.OK).body(getCapacityPlanDTO);
+	}
+```
 
 
 
