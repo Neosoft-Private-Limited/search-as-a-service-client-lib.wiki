@@ -247,10 +247,43 @@ public class GetManageCapacityPlanDTO {
 	}
 ```
 
+### How to GET Schema by Importing  JAR 
 
 
+```
+
+@Data
+@NoArgsConstructor
+@AllArgsConstructor
+@EqualsAndHashCode
+public class TableSchemaResponseDTO {
+	private int statusCode;
+	private String message;
+	private String tableName;
+	private String schemaName;
+	private List<SchemaFieldDTO> attributes;
+	private String name;
+	}
+
+```
 
 
+* For Example:-
+
+* For this API we are updating a table, so for that, we have to write an update method and pass ManageTableDTO.
+
+
+```
+   public ResponseEntity<TableSchemaResponseDTO> getSchema(@PathVariable String tableName) {
+		TableSchemaResponseDTO tableSchemaResponseDTO = manageTableServicePort.getTableSchemaIfPresent(tableName);
+		if (tableSchemaResponseDTO.getStatusCode() == 200)
+			return ResponseEntity.status(HttpStatus.OK).body(tableSchemaResponseDTO);
+		else
+			return ResponseEntity.status(HttpStatus.BAD_REQUEST).body(tableSchemaResponseDTO);
+	}
+
+
+```
 # DocumentUploads:-
 
 ![NRT](https://user-images.githubusercontent.com/87525355/149464476-8850ef9c-16a7-4348-8666-99bc9130633f.png)
