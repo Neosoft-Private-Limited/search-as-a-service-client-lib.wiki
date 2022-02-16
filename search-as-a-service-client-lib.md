@@ -246,6 +246,7 @@ public class GetManageCapacityPlanDTO {
 
 ### How to GET Schema by Importing  JAR 
 
+* For getting a Schema we are using the service layer, In the service layer, there is a getschema method which is retrieving the Schema.
 
 ```
 
@@ -267,7 +268,7 @@ public class TableSchemaResponseDTO {
 
 * For Example:-
 
-* For this API we are updating a table, so for that, we have to write an update method and pass ManageTableDTO.
+* For this API we are getting Schema, so for that, we have to write an getSchema method.
 
 
 ```
