@@ -287,7 +287,7 @@ public class TableSchemaResponseDTO {
 ```
 # DocumentUploads:-
 
-### How to UPLOAD NRT Documents By Importing  JAR 
+### How to Upload NRT Documents By Importing  JAR 
 
 * For Upload Documents we are using the service layer. there is the addDocuments method which is taking Three parameters which are collectionName, ClientID, and NRT Documents.
 
