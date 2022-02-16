@@ -320,7 +320,7 @@ public class ResponseDTO {
 }
 ```
 
-* For this api we are upload documents, so for that we have write documents method and passing payload and isNRT calling  verb layer
+* For this API we are uploading documents, so for that, we have written documents method and passing payload and NRT calling  Service layer.
 
 ```
 
