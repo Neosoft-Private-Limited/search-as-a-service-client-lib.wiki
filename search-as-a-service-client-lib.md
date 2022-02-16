@@ -4,13 +4,13 @@
 
 # How To Import client lib Jar in Eclipse IDE
 
-* There are two method to import client lib Jar in Eclipse IDE are given below 👎 
+* There are two methods to import client lib Jar in Eclipse IDE are given below 👎 
 
 ### Method:-1
 
 * Right click on your project->Build Path->Configure Build Path.
 
-* Click on libraries (its generally .jar file).
+* Click on libraries (it's generally .jar file).
 
 * Select Add External JARs.
 
@@ -32,11 +32,11 @@
 
 # Add dependencies
 
-* After Adding jar File we need to add dependencies in build.gradle file.
+* After Adding the jar File we need to add dependencies in the build.gradle file.
 
 * click on your project->build.gradle-> dependencies
 
-* Add dependencies in dependencies section
+* Add dependencies in the dependencies section
 
 * For Example:-
 
@@ -54,19 +54,25 @@
 ![Ingress CL MS](https://user-images.githubusercontent.com/87525355/149464262-e09d74c5-61e2-4db9-8e4a-f8b4034c4bb4.png)
 
 
+# ManageTables 
+
+### How to CREATE a ManageTable in client lib using Jar
+
+
+
 # Tables:-
 
-### How to create table in client lib using Jar
+### How to create a table in client lib using Jar
 
 
-* For creating tables we are using verb layer. In the verb layer there is create method which is taking collection Name and capacity planning(sku)return solrCollectionServicePort.
+* For creating tables we are using verb layer. In the verb layer, there is create a method which is taking collection Name and capacity planning(sku)return solrCollectionServicePort.
 
 
 
 
 For Example:-
 
-*  we are creating  class SolrCreateCollectionDTO  with two parameters collectionName and sku for capacity planning.
+*  We are creating class SolrCreateCollectionDTO with two parameters collection name and SKU for capacity planning.
 
 ```
 
