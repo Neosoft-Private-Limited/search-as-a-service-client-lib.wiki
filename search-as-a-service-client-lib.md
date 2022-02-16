@@ -180,20 +180,42 @@ public class ResponseDTO {
 
 
 
+### How to GET Table by Importing  JAR
+
+* For getting a Table we are using the service layer, In the service layer, there is an update method which is taking two parameter tableName and ManageTableDTO.
 
 
+```
+@Data
+@NoArgsConstructor
+@AllArgsConstructor
+@EqualsAndHashCode
+public class GetListItemsResponseDTO {
+    private int statusCode;
+    private String message;
+    private List<String> items;
+}
+
+```
+
+* For this API we are updating a table, so for that, we have to write an update method and pass ManageTableDTO.
+
+```
+
+    public ResponseEntity<GetListItemsResponseDTO> getTables() {
+		
+
+		GetListItemsResponseDTO solrGetCollectionsResponseDTO = manageTableServicePort.getTables();
+		
+
+		if (solrGetCollectionsResponseDTO.getStatusCode() == 200) {
+			return ResponseEntity.status(HttpStatus.OK).body(solrGetCollectionsResponseDTO);
+		} else {
+			return ResponseEntity.status(HttpStatus.BAD_REQUEST).body(solrGetCollectionsResponseDTO);
+		}
 
 
-
-
-
-
-
-
-
-
-
-
+```
 
 
 
