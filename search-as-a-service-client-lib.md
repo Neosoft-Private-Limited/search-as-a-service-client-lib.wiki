@@ -98,7 +98,7 @@ public class ManageTableDTO {
 
 ### How to UPDATE Table by Importing  JAR
 
-* For updating a Table we are using the service layer, In the service layer, there is an update method which is taking parameter tableName and attributes, name, and statusCode.
+* For updating a Table we are using the service layer, In the service layer, there is an update method which is taking parameters tableName and attributes, name, and statusCode.
 
 ```
 
