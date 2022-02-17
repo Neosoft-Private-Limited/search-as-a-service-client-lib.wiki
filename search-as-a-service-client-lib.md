@@ -355,7 +355,7 @@ public class ResponseDTO {
 
 ```
 
-*  We are creating  Entity class ResponseDTO with three parameters statusCode, name, responseMessage
+* For this API we are uploading documents, so for that, we have written document method and passing payload, clientID and tableName calling  Service layer.
 
 ```
 
