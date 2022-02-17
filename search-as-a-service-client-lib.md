@@ -46,7 +46,7 @@
 
 
 ```
-# ManageTables 
+# ManageTables API
 
 ### How to CREATE Table by Importing  JAR
 
